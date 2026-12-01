@@ -6917,7 +6917,7 @@ local options = {
         },
       },
       expand_cb = 'expand_set_popupoption',
-      defaults = { if_true = '' },
+      defaults = { if_true = 'width:60,border:single' },
       desc = [=[
         When not empty a floating window is used for commands that would open
         a preview window.  See |preview-popup|.
